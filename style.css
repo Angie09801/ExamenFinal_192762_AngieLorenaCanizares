@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Nunito', sans-serif;
+    background:#fff0f5;
+    color:#5a3d5c;
+}
+
+header{
+    background:#ff85b3;
+    color:white;
+    text-align:center;
+    padding:40px;
+    border-bottom-left-radius:20px;
+    border-bottom-right-radius:20px;
+}
+
+header p{
+    margin-top:10px;
+}
+
+nav{
+    margin-top:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffe4ef;
+}
+
+nav a:hover{
+    color:#3498db;
+}
+
+section{
+    width:80%;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 4px 15px rgba(255,133,179,0.25);
+}
+
+h2{
+    color:#ff4f9a;
+    margin-bottom:15px;
+}
+
+ul{
+    margin-left:20px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#ff69b4;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:25px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff4f9a;
+    transform:scale(1.05);
+}
+
+#taskList{
+    margin-top:20px;
+}
+
+footer{
+    background:#ff85b3;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+.completed{
+    text-decoration:line-through;
+    color:#999;
+}
+
+#taskList button{
+    background:#ffb6c1;
+    color:white;
+    border:none;
+    padding:5px 10px;
+    margin-left:10px;
+    border-radius:15px;
+    font-size:12px;
+    cursor:pointer;
+}
+
+#taskList button:hover{
+    background:#ff69b4;
+}
+
+#taskList li{
+    margin-bottom:10px;
+}
